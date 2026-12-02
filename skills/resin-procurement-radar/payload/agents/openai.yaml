@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "树脂招投标商机查询"
+display_name_en: "Resin Tender Opportunity Search"
+short_description: "树脂招中标首页快查，核验类型牌号、物性包装、数量验收、资质与价格口径"
+description: "查询树脂原料、改性或再生树脂、离子交换与吸附树脂、光敏树脂等招中标线索。默认全国近30天第1页，按需核验树脂类型、牌号等级、物性指标、形态包装、数量批次、验收资质及价格口径；区分树脂原料与塑料制品、涂料胶黏剂、工程施工和医疗牙科材料。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $resin-procurement-radar 查询树脂招投标商机，默认全国近30天第1页，按需核验类型牌号、物性包装、数量验收、资质和价格口径。"
+examples_zh:
+- "查询江苏近30天树脂招投标商机，先展示第1页，按环氧、酚醛、不饱和聚酯、离子交换、光敏及通用合成树脂分类。"
+- "核验我提供的树脂采购公告，整理类型牌号、新料或再生料、形态包装、物性指标、数量批次、验收资料和价格口径。"
+- "分析树脂招中标情况，未指定时间时默认近6个月，区分树脂种类、应用场景、采购阶段和金额口径，说明样本覆盖和可比性限制。"
+examples_en:
+- "Find resin tender opportunities in Jiangsu from the past 30 days, starting with page one and grouping epoxy, phenolic, unsaturated polyester, ion-exchange, photopolymer and general synthetic resins."
+- "Check my resin procurement notice for stated resin type and grade, virgin or recycled status, form and packaging, physical properties, quantities and lots, acceptance documents and price basis."
+- "Analyze resin tenders and awards, defaulting to the past six calendar months when unspecified, separating resin types, applications, procurement stages and amount bases while disclosing sample coverage and comparability limits."
+interface:
+  display_name: "树脂招投标商机查询"
+  short_description: "树脂招中标首页快查，核验类型牌号、物性包装、数量验收、资质与价格口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $resin-procurement-radar 查询树脂招投标商机，默认全国近30天第1页，按需核验类型牌号、物性包装、数量验收、资质和价格口径。"
